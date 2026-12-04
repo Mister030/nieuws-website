@@ -1,14 +1,21 @@
 import { Button, Card, Col, Form, Row } from 'react-bootstrap'
+import { toast } from 'react-toastify'
 import logo from '../assets/logo.svg'
 
 const welkomstTekst =
   "Welcome to Global News Wire's contact page! We value your feedback and inquiries. Whether you're a member of the media seeking press information, an advertiser interested in partnership opportunities, or an individual with questions about our subscription services, we're here to assist you. Please feel free to reach out to us via phone, email, or the contact form below. Our dedicated teams are ready to address your needs promptly and professionally. Thank you for choosing Global News Wire as your trusted source for reliable news and information."
 
 function ContactFormulier() {
+  function versturen(event) {
+    event.preventDefault()
+    toast.success('Thank you for your message! We will get back to you soon.')
+    event.target.reset()
+  }
+
   return (
     <Card className="mb-4">
       <Card.Body>
-        <Form>
+        <Form onSubmit={versturen}>
           <Row>
             <Form.Group as={Col} md={6} className="mb-3" controlId="naam">
               <Form.Label>Your name</Form.Label>

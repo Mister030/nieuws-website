@@ -1,5 +1,6 @@
 import { Container, Nav, Navbar } from 'react-bootstrap'
 import { NavLink, Outlet } from 'react-router-dom'
+import { ToastContainer } from 'react-toastify'
 import logo from './assets/logo.svg'
 import './App.css'
 
@@ -39,6 +40,7 @@ function App() {
       <footer className="bg-body-tertiary py-3 text-center">
         © Global News Wire | All rights reserved.
       </footer>
+      <ToastContainer position="bottom-right" autoClose={3000} />
     </div>
   )
 }

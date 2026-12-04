@@ -1,4 +1,5 @@
 import { Button, Card, Col, Form, ListGroup, Row } from 'react-bootstrap'
+import { toast } from 'react-toastify'
 import zonnepanelen from '../assets/zonnepanelen.jpg'
 import robot from '../assets/robot.jpg'
 import mars from '../assets/mars.jpg'
@@ -85,10 +86,16 @@ function NieuwsLijst({ berichten }) {
 }
 
 function Nieuwsbrief() {
+  function aanmelden(event) {
+    event.preventDefault()
+    toast.success('Thanks for signing up!')
+    event.target.reset()
+  }
+
   return (
     <Card className="mb-4">
       <Card.Body>
-        <Form>
+        <Form onSubmit={aanmelden}>
           <p className="fw-bold mb-0">Stay up-to-date with the latest news.</p>
           <Form.Group className="mb-3" controlId="nieuwsbriefEmail">
             <Form.Label>Email address</Form.Label>
