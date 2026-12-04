@@ -1,0 +1,5 @@
+/* Alle foto's in de cards even hoog, zonder ze uit te rekken */
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
