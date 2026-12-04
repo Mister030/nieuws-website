@@ -94,7 +94,7 @@ function Nieuwsbrief() {
             <Form.Label>Email address</Form.Label>
             <Form.Control type="email" placeholder="Enter email" required />
           </Form.Group>
-          <Button variant="secondary" type="submit" className="w-100">
+          <Button variant="dark" type="submit" className="w-100">
             Sign me up
           </Button>
         </Form>

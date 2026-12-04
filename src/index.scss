@@ -1,2 +1,29 @@
+// Eigen waardes voor de variabelen van Bootstrap.
+// Ze staan vóór de import, zodat Bootstrap deze waardes gebruikt in plaats van de standaard.
+
+// 1. Kleuren uit Flat UI Colors (palet 'Flat UI', flatuicolors.com/palette/defo)
+$primary: #c0392b; // Pomegranate (donker genoeg voor witte tekst op knoppen)
+$secondary: #2c3e50; // Midnight Blue
+$success: #27ae60; // Nephritis
+$info: #3498db; // Peter River
+$warning: #f1c40f; // Sun Flower
+$danger: #e74c3c; // Alizarin
+$light: #ecf0f1; // Clouds
+$dark: #2c3e50; // Midnight Blue
+
+// 2. Lettertypes van Google Fonts (de link staat in index.html)
+$font-family-sans-serif: 'Open Sans', system-ui, sans-serif;
+$headings-font-family: 'Poppins', sans-serif;
+$headings-font-weight: 700;
+$h3-font-size: 1.5rem; // iets kleiner, zodat de koppen in de zijkolom passen
+
+// 3. Een 'clean' uiterlijk zoals in de verwachte uitkomst
+$enable-rounded: false; // rechte hoeken, net als in het voorbeeld
+$card-border-width: 0; // geen randen om de cards
+$enable-shadows: true; // schaduwen aanzetten
+$card-box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.08); // schaduw onder de cards
+$btn-box-shadow: none; // knoppen zonder schaduw
+$input-box-shadow: none; // invoervelden zonder schaduw
+
 // Heel Bootstrap ophalen via SASS
 @import 'bootstrap/scss/bootstrap';

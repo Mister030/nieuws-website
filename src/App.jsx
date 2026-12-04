@@ -9,7 +9,9 @@ function Navigatie() {
       <Container>
         <Navbar.Brand as={NavLink} to="/">
           <img src={logo} alt="" width="36" height="36" className="me-2" />
-          Global News Wire
+          <span className="h5 mb-0">
+            Global <span className="text-primary">News</span> Wire
+          </span>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="hoofdmenu" />
         <Navbar.Collapse id="hoofdmenu">

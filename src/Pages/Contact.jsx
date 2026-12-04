@@ -70,7 +70,9 @@ function ContactGegevens() {
 function Contact() {
   return (
     <>
-      <h1>Get in touch</h1>
+      <h1>
+        Get in <span className="text-primary">touch</span>
+      </h1>
       <p>{welkomstTekst}</p>
       <Row>
         <Col lg={8}>
