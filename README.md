@@ -26,6 +26,10 @@ src/
 └── main.jsx         de router
 ```
 
+## Andere repo van dit thema
+
+De opdracht *Gebruiken van React Bootstrap* (pagina "News articles", RBuitkomst3) is een aparte Vite-app: https://github.com/Mister030/react-bootstrap-basis
+
 ## Waar staat wat uit de opdracht?
 
 ### Opdracht: Structuur opzetten
